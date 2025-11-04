@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patient Health Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body>
+    <div class="dashboard-grid">
+        <nav class="sidebar" aria-label="navigation">
+            <ul>
+                <li><a href="#"><i class="icon fa-solid fa-house-medical"></i>Overview</a></li>
+                <li><a href="#"><i class="icon fa-solid fa-calendar-days"></i>Appointments</a></li>
+                <li><a href="#"><i class="icon fa-solid fa-prescription-bottle-medical"></i>Prescriptions</a></li>
+                <li><a href="#"><i class="icon fa-solid fa-file-medical"></i>Reports</a></li>
+                <li><a href="#"><i class="icon fa-solid fa-gear"></i>Settings</a></li>
+            </ul>
+        </nav>
+
+        <header class="dashboard-header">
+            <div class="profile">
+                <img src="https://www.w3schools.com/howto/img_avatar.png" alt="patient profile" />
+                <span class="patient-name">BHARAT A S</span>
+            </div>
+            <button class="notification-button" aria-label="Notifications">
+                <i class="fa-solid fa-bell"></i>
+            </button>
+        </header>
+
+        <main class="main-content">
+            <section class="Health-cards" aria-label="Health metrics">
+                <div class="card card-heart" aria-label="Heart Rate">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    <h3>Heart Rate</h3>
+                    <p>76 bpm</p>
+                </div>
+
+                <div class="card card-bp" aria-label="Blood pressure">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <h3>Blood pressure</h3>
+                    <p>120/80 mmHg</p>
+                </div>
+
+                <div class="card card-oxygen" aria-label="Oxygen Level">
+                    <i class="fa-solid fa-lungs"></i>
+                    <h3>Oxygen Level</h3>
+                    <p>98%</p>
+                </div>
+
+                <div class="card card-bmi" aria-label="BMI">
+                    <i class="fa-solid fa-person"></i>
+                    <h3>BMI</h3>
+                    <p>22.1</p>
+                </div>
+            </section>
+
+            <section class="Appointments" aria-label="Appointments">
+                <h2>Appointments</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>time</th>
+                            <th>Doctor</th>
+                            <th>status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>20th Oct 2025</td>
+                            <td>9.00 AM</td>
+                            <td>Dr.V.P.Singh</td>
+                            <td>Upcoming</td>
+                        </tr>
+                        <tr>
+                            <td>12th Oct 2025</td>
+                            <td>4.00 PM</td>
+                            <td>Dr.Rahul Bhargava</td>
+                            <td>Completed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="prescriptions" aria-label=prescriptions>
+                <h2>Prescriptions</h2>
+                <ul>
+                    <div>
+                        <strong>levetiracetam</strong> 20mg - <span>Dr.V.P.Singh</span>,<span>10 days</span>
+                    </div>
+                    <div>
+                        <strong>Gefitinib</strong> 500mg - <span>Dr.Rahul Bhargava</span>,<span>30 days</span>
+                    </div>
+                </ul>
+            </section>
+        </main>
+
+        <aside class="profile-details" aria-label="Patient profile">
+            <h2>Patient profile</h2>
+            <ul>
+                <li><strong>Name: </strong>BHARAT A S</li>
+                <li><strong>Age: </strong>22</li>
+                <li><strong>Gender: </strong>Male</li>
+                <li><strong>Email: </strong>bharath2k3@gmail.com</li>
+                <li><strong>Phone: </strong>+91 9345656774</li>
+                <li><strong>Doctor Assigned: </strong>Dr.V.P.Singh</li>
+            </ul>
+        </aside>
+
+    </div>
+</body>
+
+</html>
